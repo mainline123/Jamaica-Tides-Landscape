@@ -1,13 +1,13 @@
 {
-  "updated": "Dec 11, 2026, 10:35 PM Jamaica time",
+  "updated": "Dec 12, 2026, 2:15 PM Jamaica time",
   "source": "TideCheck / FES2022 / TICON-4",
   "datum": "LAT",
   "locations": [
     {
       "name": "Montego Bay",
       "high": {
-        "time": "02:21 PM",
-        "height": "1.8"
+        "time": "03:09 PM",
+        "height": "1.7"
       },
       "low": {
         "time": "11:56 PM",
@@ -21,8 +21,8 @@
         "height": "0.9"
       },
       "low": {
-        "time": "10:41 PM",
-        "height": "0.4"
+        "time": "06:05 PM",
+        "height": "0.6"
       }
     },
     {
@@ -32,8 +32,8 @@
         "height": "0.8"
       },
       "low": {
-        "time": "03:23 AM",
-        "height": "0.3"
+        "time": "06:04 PM",
+        "height": "0.6"
       }
     },
     {
@@ -43,15 +43,15 @@
         "height": "0.9"
       },
       "low": {
-        "time": "10:58 PM",
-        "height": "0.4"
+        "time": "06:17 PM",
+        "height": "0.7"
       }
     },
     {
       "name": "Kingston",
       "high": {
-        "time": "11:30 AM",
-        "height": "1.0"
+        "time": "02:49 PM",
+        "height": "0.8"
       },
       "low": {
         "time": "11:05 PM",
@@ -65,8 +65,8 @@
         "height": "0.8"
       },
       "low": {
-        "time": "03:13 AM",
-        "height": "0.3"
+        "time": "06:10 PM",
+        "height": "0.6"
       }
     }
   ]
