@@ -1,13 +1,13 @@
 {
-  "updated": "Dec 19, 2026, 6:27 AM Jamaica time",
+  "updated": "Dec 19, 2026, 11:00 AM Jamaica time",
   "source": "TideCheck / FES2022 / TICON-4",
   "datum": "LAT",
   "locations": [
     {
       "name": "Montego Bay",
       "high": {
-        "time": "08:43 AM",
-        "height": "1.6"
+        "time": "11:09 AM",
+        "height": "1.9"
       },
       "low": {
         "time": "03:51 PM",
@@ -50,8 +50,8 @@
     {
       "name": "Kingston",
       "high": {
-        "time": "06:58 AM",
-        "height": "1.1"
+        "time": "05:41 PM",
+        "height": "0.5"
       },
       "low": {
         "time": "11:26 PM",
