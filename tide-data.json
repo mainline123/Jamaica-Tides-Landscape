@@ -1,5 +1,5 @@
 {
-  "updated": "Dec 20, 2026, 8:13 PM Jamaica time",
+  "updated": "Dec 20, 2026, 8:27 PM Jamaica time",
   "source": "TideCheck / FES2022 / TICON-4",
   "datum": "LAT",
   "locations": [
@@ -28,7 +28,7 @@
     {
       "name": "Ocho Rios",
       "high": {
-        "time": "08:20 PM",
+        "time": "09:18 PM",
         "height": "1.0"
       },
       "low": {
@@ -61,7 +61,7 @@
     {
       "name": "Port Antonio",
       "high": {
-        "time": "08:17 PM",
+        "time": "09:15 PM",
         "height": "0.9"
       },
       "low": {
