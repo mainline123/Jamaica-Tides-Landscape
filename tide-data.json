@@ -1,72 +1,72 @@
 {
-  "updated": "Dec 25, 2026, 7:52 PM Jamaica time",
+  "updated": "Dec 26, 2026, 1:57 AM Jamaica time",
   "source": "TideCheck / FES2022 / TICON-4",
   "datum": "LAT",
   "locations": [
     {
       "name": "Montego Bay",
       "high": {
-        "time": "09:09 PM",
-        "height": "1.7"
+        "time": "01:57 PM",
+        "height": "1.6"
       },
       "low": {
-        "time": "09:00 PM",
-        "height": "1.2"
+        "time": "05:48 AM",
+        "height": "0.3"
       }
     },
     {
       "name": "Falmouth",
       "high": {
-        "time": "10:22 PM",
-        "height": "1.1"
+        "time": "11:17 AM",
+        "height": "1.5"
       },
       "low": {
-        "time": "08:38 PM",
-        "height": "0.5"
+        "time": "04:25 AM",
+        "height": "0.2"
       }
     },
     {
       "name": "Ocho Rios",
       "high": {
-        "time": "10:16 PM",
-        "height": "1.0"
+        "time": "11:10 AM",
+        "height": "1.5"
       },
       "low": {
-        "time": "08:28 PM",
-        "height": "0.5"
+        "time": "04:14 AM",
+        "height": "0.2"
       }
     },
     {
       "name": "Negril",
       "high": {
-        "time": "10:31 PM",
-        "height": "1.1"
+        "time": "11:31 AM",
+        "height": "1.5"
       },
       "low": {
-        "time": "07:56 PM",
-        "height": "0.5"
+        "time": "04:40 AM",
+        "height": "0.2"
       }
     },
     {
       "name": "Kingston",
       "high": {
-        "time": "10:29 PM",
-        "height": "0.5"
+        "time": "12:14 PM",
+        "height": "1.2"
       },
       "low": {
-        "time": "08:06 PM",
-        "height": "0.4"
+        "time": "03:54 AM",
+        "height": "0.2"
       }
     },
     {
       "name": "Port Antonio",
       "high": {
-        "time": "10:14 PM",
-        "height": "1.0"
+        "time": "11:07 AM",
+        "height": "1.6"
       },
       "low": {
-        "time": "08:25 PM",
-        "height": "0.5"
+        "time": "04:05 AM",
+        "height": "0.2"
       }
     }
   ]
