@@ -1,72 +1,72 @@
 {
-  "updated": "Dec 26, 2026, 9:14 PM Jamaica time",
+  "updated": "Dec 27, 2026, 4:11 AM Jamaica time",
   "source": "TideCheck / FES2022 / TICON-4",
   "datum": "LAT",
   "locations": [
     {
       "name": "Montego Bay",
       "high": {
-        "time": "10:30 PM",
-        "height": "1.7"
+        "time": "02:33 PM",
+        "height": "1.5"
       },
       "low": {
-        "time": "10:13 PM",
-        "height": "1.0"
+        "time": "06:44 AM",
+        "height": "0.5"
       }
     },
     {
       "name": "Falmouth",
       "high": {
-        "time": "11:23 PM",
-        "height": "1.1"
+        "time": "12:03 PM",
+        "height": "1.5"
       },
       "low": {
-        "time": "09:37 PM",
-        "height": "0.5"
+        "time": "05:19 AM",
+        "height": "0.4"
       }
     },
     {
       "name": "Ocho Rios",
       "high": {
-        "time": "11:17 PM",
-        "height": "1.1"
+        "time": "11:56 AM",
+        "height": "1.5"
       },
       "low": {
-        "time": "09:25 PM",
-        "height": "0.5"
+        "time": "05:07 AM",
+        "height": "0.4"
       }
     },
     {
       "name": "Negril",
       "high": {
-        "time": "11:34 PM",
-        "height": "1.1"
+        "time": "12:18 PM",
+        "height": "1.4"
       },
       "low": {
-        "time": "10:00 PM",
-        "height": "0.5"
+        "time": "05:35 AM",
+        "height": "0.4"
       }
     },
     {
       "name": "Kingston",
       "high": {
-        "time": "11:54 PM",
-        "height": "0.5"
+        "time": "01:03 PM",
+        "height": "1.1"
       },
       "low": {
-        "time": "09:36 PM",
+        "time": "04:47 AM",
         "height": "0.4"
       }
     },
     {
       "name": "Port Antonio",
       "high": {
-        "time": "11:15 PM",
-        "height": "1.0"
+        "time": "11:52 AM",
+        "height": "1.5"
       },
       "low": {
-        "time": "09:18 PM",
-        "height": "0.5"
+        "time": "04:59 AM",
+        "height": "0.4"
       }
     }
   ]
