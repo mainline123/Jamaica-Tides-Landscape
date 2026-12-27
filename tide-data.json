@@ -1,5 +1,5 @@
 {
-  "updated": "Dec 26, 2026, 5:37 PM Jamaica time",
+  "updated": "Dec 26, 2026, 9:14 PM Jamaica time",
   "source": "TideCheck / FES2022 / TICON-4",
   "datum": "LAT",
   "locations": [
@@ -10,8 +10,8 @@
         "height": "1.7"
       },
       "low": {
-        "time": "07:22 PM",
-        "height": "1.4"
+        "time": "10:13 PM",
+        "height": "1.0"
       }
     },
     {
@@ -21,7 +21,7 @@
         "height": "1.1"
       },
       "low": {
-        "time": "05:53 PM",
+        "time": "09:37 PM",
         "height": "0.5"
       }
     },
@@ -32,7 +32,7 @@
         "height": "1.1"
       },
       "low": {
-        "time": "05:51 PM",
+        "time": "09:25 PM",
         "height": "0.5"
       }
     },
@@ -43,7 +43,7 @@
         "height": "1.1"
       },
       "low": {
-        "time": "06:03 PM",
+        "time": "10:00 PM",
         "height": "0.5"
       }
     },
@@ -54,7 +54,7 @@
         "height": "0.5"
       },
       "low": {
-        "time": "08:06 PM",
+        "time": "09:36 PM",
         "height": "0.4"
       }
     },
@@ -65,8 +65,8 @@
         "height": "1.0"
       },
       "low": {
-        "time": "05:54 PM",
-        "height": "0.4"
+        "time": "09:18 PM",
+        "height": "0.5"
       }
     }
   ]
