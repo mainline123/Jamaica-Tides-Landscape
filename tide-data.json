@@ -1,71 +1,71 @@
 {
-  "updated": "Dec 27, 2026, 7:33 PM Jamaica time",
+  "updated": "Dec 28, 2026, 2:41 AM Jamaica time",
   "source": "TideCheck / FES2022 / TICON-4",
   "datum": "LAT",
   "locations": [
     {
       "name": "Montego Bay",
       "high": {
-        "time": "11:58 PM",
+        "time": "03:05 PM",
         "height": "1.5"
       },
       "low": {
-        "time": "09:00 PM",
-        "height": "1.2"
+        "time": "07:39 AM",
+        "height": "0.7"
       }
     },
     {
       "name": "Falmouth",
       "high": {
-        "time": "12:03 PM",
-        "height": "1.5"
+        "time": "12:50 PM",
+        "height": "1.4"
       },
       "low": {
-        "time": "07:40 PM",
-        "height": "0.5"
+        "time": "06:17 AM",
+        "height": "0.6"
       }
     },
     {
       "name": "Ocho Rios",
       "high": {
-        "time": "11:56 AM",
-        "height": "1.5"
+        "time": "12:42 PM",
+        "height": "1.4"
       },
       "low": {
-        "time": "07:33 PM",
+        "time": "06:05 AM",
         "height": "0.5"
       }
     },
     {
       "name": "Negril",
       "high": {
-        "time": "12:18 PM",
+        "time": "01:06 PM",
         "height": "1.4"
       },
       "low": {
-        "time": "07:56 PM",
-        "height": "0.5"
+        "time": "06:37 AM",
+        "height": "0.6"
       }
     },
     {
       "name": "Kingston",
       "high": {
-        "time": "01:03 PM",
-        "height": "1.1"
+        "time": "02:46 AM",
+        "height": "0.6"
       },
       "low": {
-        "time": "08:52 PM",
-        "height": "0.4"
+        "time": "05:53 AM",
+        "height": "0.5"
       }
     },
     {
       "name": "Port Antonio",
       "high": {
-        "time": "11:52 AM",
-        "height": "1.5"
+        "time": "12:38 PM",
+        "height": "1.4"
       },
       "low": {
-        "time": "08:25 PM",
+        "time": "05:57 AM",
         "height": "0.5"
       }
     }
