@@ -1,5 +1,5 @@
 {
-  "updated": "Jan 1, 2027, 1:23 PM Jamaica time",
+  "updated": "Jan 1, 2027, 6:56 PM Jamaica time",
   "source": "TideCheck / FES2022 / TICON-4",
   "datum": "LAT",
   "locations": [
@@ -17,8 +17,8 @@
     {
       "name": "Falmouth",
       "high": {
-        "time": "04:38 PM",
-        "height": "0.9"
+        "time": "07:13 PM",
+        "height": "0.8"
       },
       "low": {
         "time": "11:26 PM",
@@ -28,8 +28,8 @@
     {
       "name": "Ocho Rios",
       "high": {
-        "time": "04:22 PM",
-        "height": "0.9"
+        "time": "07:03 PM",
+        "height": "0.8"
       },
       "low": {
         "time": "11:10 PM",
@@ -39,7 +39,7 @@
     {
       "name": "Negril",
       "high": {
-        "time": "05:01 PM",
+        "time": "07:25 PM",
         "height": "0.9"
       },
       "low": {
@@ -50,19 +50,19 @@
     {
       "name": "Kingston",
       "high": {
-        "time": "06:28 PM",
+        "time": "07:27 PM",
         "height": "0.4"
       },
       "low": {
-        "time": "03:43 PM",
-        "height": "0.4"
+        "time": "11:52 PM",
+        "height": "0.3"
       }
     },
     {
       "name": "Port Antonio",
       "high": {
-        "time": "04:14 PM",
-        "height": "0.8"
+        "time": "06:57 PM",
+        "height": "0.7"
       },
       "low": {
         "time": "10:58 PM",
